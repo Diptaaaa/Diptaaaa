@@ -1,38 +1,37 @@
-# Muhammad Rafli Pradipta
-### Junior Data Analyst & IT Graduate
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Muhammad Rafli Pradipta, Junior Data Analyst: dari data berantakan jadi laporan yang enak dibaca">
+</p>
 
-Lulusan S1 Pendidikan Teknologi Informasi dari Fakultas Ilmu Komputer (FILKOM), Universitas Brawijaya (IPK 3.75/4.00). Memiliki keahlian praktis dalam analisis data (data cleaning, exploratory data analysis, business intelligence, dan pemodelan database relasional) serta pengembangan sistem informasi dan web.
+Saya mengolah data mentah sampai jadi dashboard yang gampang dipahami, dan kalau perlu sekalian membangun webnya. Lulusan S1 Pendidikan Teknologi Informasi, Universitas Brawijaya, dan berdomisili di Malang.
 
-[LinkedIn](https://linkedin.com/in/muhammad-rafli-pradipta) • [Email](mailto:raflipradipta321@gmail.com) • [Malang, Jawa Timur, Indonesia](https://maps.google.com/?q=Malang)
+*Junior data analyst based in Malang, Indonesia. I clean messy data, turn it into readable dashboards, and build web apps along the way.*
 
----
+**[LinkedIn](https://www.linkedin.com/in/muhammad-rafli-pradipta-45b165288/)** · **[Email](mailto:raflipradipta321@gmail.com)**
 
-### Ringkasan Profil
+## Karya pilihan
 
-- **Pendidikan**: S1 Pendidikan Teknologi Informasi, Fakultas Ilmu Komputer, Universitas Brawijaya (2022–2026), IPK 3.75/4.00.
-- **Fokus Keahlian**: Data Analytics, Business Intelligence, Data Preprocessing, Relational Databases, serta implementasi sistem web berbasis teknologi informasi.
-- **Sertifikasi Profesional**:
-  - Google Data Analytics Professional Certificate
-  - IBM Data Analyst Professional Certificate
-  - Meta Front-End Developer Certificate
-  - Microsoft Office Desktop Application Competency
+| Proyek | Ceritanya | Dibuat dengan |
+|---|---|---|
+| **[Google Review Monitor](https://github.com/Diptaaaa/google-review-monitor)** | Ulasan Google dari banyak outlet terkumpul di satu Google Sheets, dan keluhan langsung ditandai | Python, Apps Script |
+| **[Cyclistic](https://github.com/Diptaaaa/cyclistic-bike-share-analysis)** | Membedah 5,5 juta perjalanan sepeda untuk mencari beda kebiasaan member dan pengguna kasual | Python, SQL |
+| **[Finance Tracker Bot](https://github.com/Diptaaaa/bot_telegram_pencatatan_keuangan)** | Catat pengeluaran lewat Telegram, cukup ketik `- 25k makan siang` | Python, SQLite |
+| **[Tesla dan GameStop](https://github.com/Diptaaaa/Project-Option-1---Python-Project-for-Data-Science)** | Harga saham dibandingkan dengan pendapatan perusahaannya, dari web scraping sampai grafik | Python, BeautifulSoup |
+| **[Little Lemon](https://github.com/Diptaaaa/Little-Lemon-Restaurant---Web-Application-Table-Reservation-System)** | Web restoran dengan reservasi meja dan menu yang bisa difilter | HTML, CSS, JavaScript |
 
----
+## Yang biasa saya pakai
 
-### Kompetensi Teknis & Alat
+| Untuk | Alatnya |
+|---|---|
+| **Mengolah data** | Python (Pandas, NumPy, Matplotlib, Seaborn), data cleaning, EDA, analisis statistik |
+| **Membuat dashboard** | Power BI, Tableau, Streamlit, IBM Cognos Analytics, Excel |
+| **Menata database** | SQL, MySQL, desain database, star schema |
+| **Membangun web** | HTML, CSS, JavaScript, PHP, React, Laravel, REST API |
+| **Bekerja bareng** | Git, GitHub, Google Colab, Figma, VS Code |
 
-| Kategori | Teknologi & Tools |
-| :--- | :--- |
-| **Analisis Data & Statistik** | Python (Pandas, NumPy, Matplotlib, Seaborn), Exploratory Data Analysis (EDA), Data Cleaning & Wrangling, Statistical Analysis |
-| **Business Intelligence & Visualisasi** | Microsoft Power BI, Tableau, Streamlit, IBM Cognos Analytics, Microsoft Excel (Pivot Tables, Advanced Formulas, Slicers) |
-| **Basis Data** | SQL, MySQL, Database Design, Star-Schema Analytical Modeling |
-| **Pengembangan Web & Sistem** | HTML, CSS, JavaScript, PHP, React, Laravel, REST API fundamentals |
-| **Tools & Kolaborasi** | Git, GitHub, Google Colab, Figma, VS Code |
+## Pendidikan dan sertifikasi
 
----
-
-### Kontak
-
-- **Email**: raflipradipta321@gmail.com
-- **LinkedIn**: [linkedin.com/in/muhammad-rafli-pradipta](https://linkedin.com/in/muhammad-rafli-pradipta)
-- **Domisili**: Malang, Jawa Timur, Indonesia
+- **S1 Pendidikan Teknologi Informasi**, Fakultas Ilmu Komputer, Universitas Brawijaya (2022-2026), IPK 3,75/4,00
+- Google Data Analytics Professional Certificate
+- IBM Data Analyst Professional Certificate
+- Meta Front-End Developer Certificate
+- Microsoft Office Desktop Application Competency
