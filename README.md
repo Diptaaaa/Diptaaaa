@@ -17,6 +17,7 @@ Saya mengolah data mentah sampai jadi dashboard yang gampang dipahami, dan kalau
 | **[Tema Ruang Belajar](https://github.com/Diptaaaa/moodle-theme_ruangbelajar)** | Halaman masuk Moodle disulap jadi muka kedai, dan warna brandnya diganti lewat pengaturan | SCSS, PHP, Moodle |
 | **[Company Profile CMS](https://github.com/Diptaaaa/company-profile-cms)** | Isi website grup kuliner diubah dari panel admin, tekan Terbitkan, lalu situsnya tersusun ulang sendiri | Laravel, Filament, Next.js |
 | **[Chatbot Knowledge Generator](https://github.com/Diptaaaa/chatbot-knowledge-generator)** | Data menu dan cabang di Excel diperiksa, lalu disusun jadi teks berlabel supaya chatbot tidak salah harga | Python, Excel |
+| **[Code-Driven Motion](https://github.com/Diptaaaa/code-driven-motion)** | Dua film promosi restoran yang gambar, gerak kamera, dan musiknya ditulis sebagai kode, tanpa video editor | JavaScript, WebGL2, Python |
 | **[Cyclistic](https://github.com/Diptaaaa/cyclistic-bike-share-analysis)** | Membedah 5,5 juta perjalanan sepeda untuk mencari beda kebiasaan member dan pengguna kasual | Python, SQL |
 | **[Finance Tracker Bot](https://github.com/Diptaaaa/bot_telegram_pencatatan_keuangan)** | Catat pengeluaran lewat Telegram, cukup ketik `- 25k makan siang` | Python, SQLite |
 | **[Tesla dan GameStop](https://github.com/Diptaaaa/Project-Option-1---Python-Project-for-Data-Science)** | Harga saham dibandingkan dengan pendapatan perusahaannya, dari web scraping sampai grafik | Python, BeautifulSoup |
