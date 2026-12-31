@@ -14,6 +14,7 @@ Saya mengolah data mentah sampai jadi dashboard yang gampang dipahami, dan kalau
 |---|---|---|
 | **[Google Review Monitor](https://github.com/Diptaaaa/google-review-monitor)** | Ulasan Google dari banyak outlet terkumpul di satu Google Sheets, dan keluhan langsung ditandai | Python, Apps Script |
 | **[Ruang Belajar](https://github.com/Diptaaaa/moodle-local_ruangbelajar)** | Karyawan cukup mengetik kode cabang, belajar lewat HP, lalu sertifikatnya terbit sendiri | PHP, JavaScript, Moodle |
+| **[Tema Ruang Belajar](https://github.com/Diptaaaa/moodle-theme_ruangbelajar)** | Halaman masuk Moodle disulap jadi muka kedai, dan warna brandnya diganti lewat pengaturan | SCSS, PHP, Moodle |
 | **[Cyclistic](https://github.com/Diptaaaa/cyclistic-bike-share-analysis)** | Membedah 5,5 juta perjalanan sepeda untuk mencari beda kebiasaan member dan pengguna kasual | Python, SQL |
 | **[Finance Tracker Bot](https://github.com/Diptaaaa/bot_telegram_pencatatan_keuangan)** | Catat pengeluaran lewat Telegram, cukup ketik `- 25k makan siang` | Python, SQLite |
 | **[Tesla dan GameStop](https://github.com/Diptaaaa/Project-Option-1---Python-Project-for-Data-Science)** | Harga saham dibandingkan dengan pendapatan perusahaannya, dari web scraping sampai grafik | Python, BeautifulSoup |
